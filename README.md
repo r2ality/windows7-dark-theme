@@ -25,4 +25,4 @@ Then open System Settings → Themes and select:
 ## Demo
 
 ![Theme demo 1](https://raw.githubusercontent.com/r2ality/windows7-dark-theme/refs/heads/main/ThemeDemo/Screenshot%20from%202026-12-20%2019-36-36.png)
-![Theme demo 2](https://raw.githubusercontent.com/r2ality/windows7-dark-theme/refs/heads/main/ThemeDemo/Screenshot%20from%202026-12-20%2020-00-16.png)
+![Theme demo 2](https://raw.githubusercontent.com/r2ality/windows7-dark-theme/refs/heads/main/ThemeDemo/Screenshot%20from%202026-12-20%2020-25-18.png)
