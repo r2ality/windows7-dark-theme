@@ -15,3 +15,8 @@ Then open System Settings → Themes and select:
   Desktop: Windows 7 Dark (or Windows-7-Dark)
   Window borders: Windows-7-Dark
   Icons: Windows-7
+
+## Demo
+
+![Theme demo 1]()
+![Theme demo 2]()
