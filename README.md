@@ -3,7 +3,7 @@ A dark theme for Cinnnamon that looks like Windows 7.
 
 I will be updating this theme, it is not finished, but you can use it.
 
-[Download it](https://github.com/r2ality/windows7-dark-theme/releases/tag/WIn7Dark)
+[Download it](https://github.com/r2ality/windows7-dark-theme/releases/latest)
 
 ## Preparation
 
