@@ -22,6 +22,9 @@ Then open System Settings → Themes and select:
   Window borders: Windows-7-Dark
   Icons: Windows-7
 
+## Post-installation
+If you want more detailed replication, you can download a different font.
+
 ## Demo
 
 ![Theme demo 1](https://raw.githubusercontent.com/r2ality/windows7-dark-theme/refs/heads/main/ThemeDemo/Screenshot%20from%202026-12-20%2019-36-36.png)
