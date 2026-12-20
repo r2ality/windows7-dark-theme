@@ -1,2 +1,17 @@
 # windows7-dark-theme
 A dark theme for Cinnnamon that looks like Windows 7.
+
+[Download it](https://github.com/r2ality/windows7-dark-theme/releases/tag/WIn7Dark)
+
+## Manual install
+
+```bash
+  mkdir -p ~/.themes ~/.icons
+  cp -r Windows-7-Dark ~/.themes/
+  cp -r Windows-7 ~/.icons/
+  ```
+Then open System Settings → Themes and select:
+  Controls / Applications: Windows-7-Dark
+  Desktop: Windows 7 Dark (or Windows-7-Dark)
+  Window borders: Windows-7-Dark
+  Icons: Windows-7
