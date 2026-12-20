@@ -5,6 +5,10 @@ I will be updating this theme, it is not finished, but you can use it.
 
 [Download it](https://github.com/r2ality/windows7-dark-theme/releases/tag/WIn7Dark)
 
+## Preparation
+
+[Install the icon pack first.](https://github.com/B00merang-Artwork/Windows-7/archive/master.zip)
+
 ## Manual install
 
 ```bash
