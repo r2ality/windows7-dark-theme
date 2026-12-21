@@ -23,7 +23,18 @@ Then open System Settings → Themes and select:
   Icons: Windows-7
 
 ## Post-installation
+
 If you want more detailed replication, you can download a different font.
+
+Install CinnVIIStarkMenu.
+
+Right click on the Cinnamon taskbar > Applets > Downloads > Look for CinnVIIStarkMenu > Download > Manage
+
+Double click on CinnVIIStarkMenu > Right click on Cinnamon > Click on panel edit mode > move the new menu to start
+
+Right click on old menu > Remove menu > Click yes
+
+You should be done after that.
 
 ## Demo
 
