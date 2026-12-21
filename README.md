@@ -27,6 +27,10 @@ Then open System Settings → Themes and select:
 
 If you want more detailed replication, you can download a different font.
 
+Microsoft Fonts: Microsoft fonts have differing names depending on the package manager, so you will need to look it up for your distro. The system font used is Segoe UI Variable.
+
+Terminal font: You can use [https://github.com/source-foundry/Hack](https://github.com/source-foundry/Hack)
+
 Install CinnVIIStarkMenu.
 
 Right click on the Cinnamon taskbar > Applets > Downloads > Look for CinnVIIStarkMenu > Download > Manage
