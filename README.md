@@ -15,6 +15,7 @@ I will be updating this theme, it is not finished, but you can use it.
   mkdir -p ~/.themes ~/.icons
   cp -r Windows-7-Dark ~/.themes/
   cp -r Windows-7 ~/.icons/
+  cp -r AeroCursor ~/.icons
   ```
 Then open System Settings → Themes and select:
   Controls / Applications: Windows-7-Dark
