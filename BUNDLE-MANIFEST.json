@@ -1,0 +1,8 @@
+{
+  "fallback_theme": "Windows-7-Dark",
+  "experimental_theme": "AeroExperimental",
+  "icon_theme": "Windows-7",
+  "upstream": "https://github.com/Milli189/GTKAerofork",
+  "license": "GPL-3.0",
+  "notes": "Fallback copied unchanged from Windows-7-Dark-Cinnamon-Aero-Glass-Clear.zip."
+}

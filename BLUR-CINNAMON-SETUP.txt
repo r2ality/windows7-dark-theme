@@ -1,0 +1,65 @@
+Windows 7 Dark — Optional live Aero blur for Cinnamon
+====================================================
+
+This theme now contains real alpha transparency in:
+  * Muffin/Metacity titlebar PNG artwork (focused and unfocused states)
+  * GTK 3 client-side headerbars and titlebars
+
+Transparent pixels let the desktop/compositor show through. To turn that
+into the frosted-glass Aero effect, install and enable the separate
+"Blur Cinnamon" extension:
+
+  https://cinnamon-spices.linuxmint.com/extensions/view/104
+
+The extension is not bundled into this theme. It is maintained separately
+and needs Cinnamon 6.0 or newer (Mint 21.3 or newer).
+
+Recommended setup
+-----------------
+1. Open Cinnamon System Settings -> Extensions.
+2. Open the Download tab, find "Blur Cinnamon", and install it.
+3. Return to Manage, select Blur Cinnamon, and enable it with the + button.
+4. Open its settings using the gear button.
+5. For GTK 3 titlebars on X11, open Component-specific settings, choose
+   Windows, and enable "Blur window title bars".
+6. Choose Gaussian blur or Dual Kawase blur for a smooth glass backdrop.
+7. Keep the titlebar tint dark (near-black/navy) and choose a moderate
+   blur strength. The theme's own top reflection and blue rim remain visible.
+
+If you also want blur behind the full application window:
+  * Enable "Application windows" in General setup.
+  * Under Component-specific settings -> Windows, enable the desired
+    window entries or the Default window settings entry.
+  * Keep the window opacity at 100% if only transparent titlebar regions
+    should reveal the blur; lower window opacity affects the whole window.
+
+Compatibility notes
+-------------------
+* The extension's dedicated titlebar-blur option is documented for GTK 3
+  windows under X11. GTK 4 titlebar transparency is not supported by that
+  path, so GTK 4 headerbars use a matching opaque blue Aero gradient fallback.
+* Muffin/Metacity server-side window decorations now use transparent PNG
+  alpha. This reveals the compositor underneath. The extension's specific
+  GTK 3 titlebar blur control is not documented as applying to those
+  server-side decoration pixels, so they may show transparency without
+  the same live blur depending on Cinnamon/session version.
+* Do not run Picom alongside Muffin as a second compositor. This theme
+  does not replace Cinnamon's compositor or change your session settings.
+* The theme remains usable without Blur Cinnamon; the bars will be
+  translucent rather than frosted/blurred.
+
+Reference:
+  Blur Cinnamon documentation:
+  https://cinnamon-spices.linuxmint.com/extensions/view/104
+
+  KDE Aurorae documentation (inspiration only; not a Cinnamon component):
+  https://develop.kde.org/docs/plasma/aurorae/
+
+
+Clearer glass appearance
+------------------------
+The updated titlebar tint is less opaque and more blue-cyan than the earlier
+charcoal-glass revision. For a frosted Windows 7 look rather than a clear
+transparent overlay, enable the extension's GTK 3 titlebar blur as described
+above. Muffin/Metacity decoration alpha itself reveals the desktop but may
+not be blurred by the GTK-specific option.

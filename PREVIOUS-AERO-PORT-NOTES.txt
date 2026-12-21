@@ -1,0 +1,78 @@
+Windows 7 Dark — Cinnamon Aero Glass Port
+==========================================
+
+This revision adds real translucent Aero title bars while preserving the
+black global theme, Windows 7 deskbar artwork, taskbar open/inactive state
+mapping, original window controls, icons and Nemo Aero file-selection
+effect.
+
+Cinnamon compatibility
+----------------------
+* Muffin/Metacity server-side window decorations use RGBA titlebar assets.
+  The complete frame backing layer is transparent; focused titlebar image
+  pixels have a stronger dark tint and inactive titlebars are more
+  transparent.
+* GTK 3 client-side headerbars/titlebars use RGBA CSS backgrounds. Their
+  text and colored title controls remain opaque and readable.
+* GTK 3 toolbars, menubars and search bars retain the matching dark glass
+  surface.
+* GTK 4 headerbars use a matching blue Aero glass-style gradient as an
+  opaque fallback because Blur Cinnamon's dedicated titlebar transparency/
+  blur route is documented for GTK 3 only.
+* The original Windows 7 colored minimize/maximize/close buttons and
+  Cinnamon deskbar artwork are preserved.
+* XFWM4-specific assets are not required by Cinnamon and are not used.
+
+Transparency and blur
+---------------------
+The titlebar images and GTK 3 CSS now contain actual alpha transparency;
+they are not just opaque gradients painted to resemble glass. Muffin's
+compositor can therefore show the content behind the titlebar through
+those regions.
+
+For a frosted/blurred Aero effect, install the separate Blur Cinnamon
+extension and enable its GTK 3 "Blur window title bars" option. That
+dedicated titlebar-blur option is documented for GTK 3 under X11. See
+BLUR-CINNAMON-SETUP.txt for installation and recommended settings.
+
+The extension can blur application windows when explicitly enabled, but
+the GTK 3 titlebar blur control is not documented as applying to all
+server-side Metacity decoration pixels. Some Muffin/session combinations
+may therefore show the Metacity alpha as transparent without adding the
+same live blur. GTK 4 titlebars are not supported by this GTK 3 route; the theme uses an opaque blue Aero fallback there.
+
+Do not run Picom as a second compositor alongside Muffin. This port does
+not replace Cinnamon's compositor, alter session settings, or install
+extensions automatically.
+
+Upstream inspiration
+--------------------
+GTK Aero visual approach:
+  https://github.com/xRUS47x/Aero-Glass-XFCE4
+
+KDE Plasma Aurorae demonstrates the separate SVG-based decoration
+mechanism for transparent and blurred titlebars. Aurorae/KWin assets
+cannot be loaded directly by Cinnamon, so the appearance was adapted to
+Muffin's Metacity XML/PNG and GTK CSS formats:
+  https://develop.kde.org/docs/plasma/aurorae/
+
+Blur Cinnamon extension:
+  https://cinnamon-spices.linuxmint.com/extensions/view/104
+
+This is a theme-only change. It does not modify the user's Cinnamon
+settings, install a compositor, or run a script automatically.
+
+
+Clear-glass refinement
+----------------------
+The latest revision lightens the focused titlebar to a translucent blue-cyan
+glass tint with a bright upper reflection, soft horizontal sheen and a thin
+blue lower rim. Unfocused windows use the same glass treatment at reduced
+opacity. The center remains alpha-transparent so the desktop/compositor can
+show through. GTK 3 client-side titlebars use a matching semi-transparent
+blue glass stack.
+
+Window control buttons are widened slightly (Metacity 25px -> 29px; GTK
+client-side controls 31px -> 34px) while keeping the existing Windows 7
+colored normal/hover/pressed artwork. This makes the controls more horizontal
+and less square without changing their state behavior.

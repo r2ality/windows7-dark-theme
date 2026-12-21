@@ -1,0 +1,38 @@
+AeroExperimental port notes
+===========================
+
+Upstream source: https://github.com/Milli189/GTKAerofork
+Upstream description: a Windows 7 GTK theme fork intended to integrate with
+AeroThemePlasma. Its README lists Cinnamon among supported GTK desktops, but
+the Cinnamon stylesheet is an older implementation.
+
+Port strategy
+-------------
+- The prior Windows-7-Dark-Cinnamon-Aero-Glass-Clear release is preserved
+  unchanged under Windows-7-Dark as a fallback.
+- AeroExperimental starts from the same known-good modernized GTK/Cinnamon
+  theme and adds the legacy GTKAerofork Cinnamon menu/layout layer.
+- The source's classic menu geometry, menu assets and CinnXPStarkMenu hooks
+  are carried over with black surfaces and light text.
+- The modern Cinnamon grouped-window-list state rules are retained. Idle
+  launchers remain transparent; active-window and hover artwork is only
+  applied to the matching state. This avoids the old all-buttons-look-open
+  regression from broad background rules.
+- The existing GTK2/3/4 theme files, alpha titlebar artwork, colored Windows 7
+  window controls, Aero hover states, taskbar artwork and Nemo file selection
+  remain present in the experimental variant.
+- The GTK4 file is kept from the cleaned modern theme; the old upstream
+  GTK4 stylesheet has unresolved merge markers and is not copied verbatim.
+
+Compatibility note
+------------------
+The current base includes modern GTK3/GTK4 selectors and Cinnamon shell
+compatibility additions, while the older layout rules are isolated at the end
+of cinnamon/cinnamon.css. This is a best-effort compatibility port, not a
+live Cinnamon session test.
+
+License and attribution
+-----------------------
+GTKAerofork is declared under GNU GPL version 3 in its LICENSE file. The
+original license is retained in AeroExperimental/LICENSE. The theme remains
+redistributable under the applicable GPL terms.
